@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    background-color: #1B244A;
+}
+
+h3 {
+    font-size: 40px;
+    text-align: center;
+}
+
+button {
+    
+    width: 45px;
+    height: 45px;
+    border: 1px solid #9AABD8;
+    border-radius: 10px;
+
+}
+
+.div-add {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#home-result ,#guest-result {
+    font-family: 'Cursed Timer ULiL', sans-serif; 
+    font-size: 90px;
+    color: red;         
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+
+.div-result {
+    background-color: #080001;
+    width: 155px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
